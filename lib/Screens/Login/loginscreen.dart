@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:instagram_clone/Screens/Login/singupscreen.dart';
+import 'package:instagram_clone/Screens/bottomnav/bottomnavscreen.dart';
 import 'package:instagram_clone/Widgets/uihelper.dart';
 
 class LoginScreen extends StatelessWidget {
@@ -60,7 +62,14 @@ class LoginScreen extends StatelessWidget {
                   ),
                   SizedBox(height: 10),
                   UiHelper.CustomButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => BottomNavScreen(),
+                        ),
+                      );
+                    },
                     text: "Log In",
                     fontSize: 14.0,
                     fontWeight: FontWeight.w700,
@@ -84,7 +93,7 @@ class LoginScreen extends StatelessWidget {
                           ),
                         ),
                       ),
-                    ]
+                    ],
                   ),
                   SizedBox(height: 25),
                   UiHelper.CustomText(
@@ -106,7 +115,14 @@ class LoginScreen extends StatelessWidget {
                         fontFamily: "regular",
                       ),
                       TextButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => SingUpScreen(),
+                            ),
+                          );
+                        },
                         child: Text(
                           "Sign up.",
                           style: TextStyle(
@@ -117,9 +133,8 @@ class LoginScreen extends StatelessWidget {
                           ),
                         ),
                       ),
-                    ]
-                  )
-
+                    ],
+                  ),
                 ],
               ),
             ),
